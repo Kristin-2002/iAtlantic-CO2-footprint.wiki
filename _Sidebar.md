@@ -3,7 +3,7 @@
 * [How to contribute](https://github.com/Kristin-2002/iAtlantic-CO2-footprint/wiki/How-to-contribute)
 
 **Data**
-* [Carbon uptake by biomass](https://github.com/Kristin-2002/iAtlantic-CO2-footprint/wiki/Carbon-uptake-by-biomasses)
+* [Carbon uptake by biomass](https://github.com/Kristin-2002/iAtlantic-CO2-footprint/wiki/Carbon-uptake-by-biomass)
 
 **Methodes**
 * [Travel Carbon estimates](https://github.com/Kristin-2002/iAtlantic-CO2-footprint/wiki/Methods-to-estimate-travel-carbon-equivalent-emissions)
